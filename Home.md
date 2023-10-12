@@ -31,4 +31,7 @@ Welcome to the Repo-11 wiki!
  o charge of bot, should work nonstop for 4-5 hrs maximum, without breaks and heat. It should have medium storage capacity. Source for charge should be 
  Ballery. It should have LCD display, It should be able to display total amount, and should make our Shopping easier.
 
+ ## d) Morphological Chart 
+
  
+![10_12_2023 1_27_46 PM](https://github.com/C-Div-2023-24-Odd/Repo-11/assets/145902584/7ea94e9f-3e7c-4445-aa4f-5fb656713187)
