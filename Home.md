@@ -22,3 +22,13 @@ Welcome to the Repo-11 wiki!
  ## b) Function Tree
 
 ![WhatsApp Image 2023-10-12 at 11 28 15 AM](https://github.com/C-Div-2023-24-Odd/Repo-11/assets/145902584/1b51e5d3-6fb7-4d48-b32c-dcc43371a49d)
+
+ ## c) Problem Definition 
+ Design a Automatic smart trolley
+ which is used to move significant load from one place to makes our shopping experience cases. It should be portable bot which should move in all 4 
+ direction, It should be app through controlling device, ise, Bluetooth It should be capable to store maximum capacity. It should have buzzer induction. 
+ Box should be open by scanning card. Material should be non-toxic & light weight. Maximum budget should be 5k- 7k, Warranty must be for 1 year, Duration 
+ o charge of bot, should work nonstop for 4-5 hrs maximum, without breaks and heat. It should have medium storage capacity. Source for charge should be 
+ Ballery. It should have LCD display, It should be able to display total amount, and should make our Shopping easier.
+
+ 
