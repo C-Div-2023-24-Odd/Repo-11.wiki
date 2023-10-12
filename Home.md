@@ -17,5 +17,8 @@ Welcome to the Repo-11 wiki!
 |12.|Storage Capacity[S,M,L]| Medium | Objective|
 |13.|Do you want to Close the box Manually| No, It should be automatically| Objective| 
 |14.|Safety| Obviously| Objective |
-|15.|How should the control be| It should be user friendly| Objective|  
+|15.|How should the control be| It should be user friendly| Objective| 
 
+ ## b) Function Tree
+
+![WhatsApp Image 2023-10-12 at 11 28 15 AM](https://github.com/C-Div-2023-24-Odd/Repo-11/assets/145902584/1b51e5d3-6fb7-4d48-b32c-dcc43371a49d)
